@@ -1,0 +1,21 @@
+Grafana Loki Setup
+
+Started Loki using Docker:
+
+docker run -d --name loki -p 3100:3100 -v $(pwd)/monitoring/loki-config.yaml:/etc/loki/local-config.yaml grafana/loki:latest -config.file=/etc/loki/local-config.yaml
+
+View logs:
+
+docker logs loki
+
+Check running containers:
+
+docker ps
+
+Stop Loki:
+
+docker stop loki
+
+Remove Loki:
+
+docker rm loki
